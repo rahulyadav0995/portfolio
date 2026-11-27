@@ -1,0 +1,31 @@
+{
+  "name": "Rahul Yadav",
+  "shortName": "Rahul",
+  "tagline": "AI PM",
+  "role": "AI Product Manager",
+  "headline": "Hi, I'm Rahul. I build AI products that talk, sell and support.",
+  "intro": "I've built AI chatbots, voice agents and omnichannel automation for e-commerce, taking each from idea to launch to revenue. Here I write about the products I've built and the decisions behind them.",
+  "photo": "",
+  "banner": "I'm open to AI product roles and freelance projects.",
+  "linkedin": "https://www.linkedin.com/in/rahul-yadav-396137198/",
+  "contactFormEndpoint": "",
+  "highlights": [
+    { "value": "~90%", "label": "of customer queries resolved by AI bots I built", "project": "ai-support-chatbot" },
+    { "value": "~75%", "label": "connect rate on AI voice calls", "project": "ai-voice-agents" },
+    { "value": "45% → 80%", "label": "WhatsApp delivery after my retry engine", "project": "whatsapp-delivery-engine" },
+    { "value": "Up to 9.3x", "label": "merchant ROI on AI calling", "project": "ai-voice-agents" }
+  ],
+  "approach": [
+    { "title": "Start from the customer's problem", "text": "I spend time with merchants and in monthly feedback calls before deciding what to build." },
+    { "title": "Tie every feature to revenue", "text": "Pricing, positioning and sales enablement are part of the product, not an afterthought." },
+    { "title": "Ship, measure, improve", "text": "SQL, dashboards and A/B tests tell me what's working and what to fix next." },
+    { "title": "Lead across teams", "text": "I run squads of engineering, design and data science, and work closely with sales and marketing on launches." }
+  ],
+  "tools": "SQL, Metabase, Looker Studio, Figma, Jira, Dialogflow, Meta Cloud API, RAG and MCP.",
+  "certifications": [
+    { "title": "AI for Everyone", "issuer": "DeepLearning.AI (Andrew Ng)", "url": "" },
+    { "title": "AI for Product Management", "issuer": "Pendo.io", "url": "" },
+    { "title": "Analyze Data to Answer Questions", "issuer": "Google", "url": "" },
+    { "title": "SQL & Statistics", "issuer": "365 Data Science", "url": "" }
+  ]
+}

@@ -1,0 +1,175 @@
+media:
+  input: public/images
+  output: /images
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: projects
+    label: Case studies
+    type: collection
+    path: content/projects
+    filename: '{short}.md'
+    create:
+      label: New case study
+    view:
+      fields: [short, category, order, draft]
+      primary: short
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: short
+        label: Short name
+        description: Used in the menu and in the page address. Keep it to 2–3 words.
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: string
+        description: e.g. Conversational AI, Voice AI, Integrations
+      - name: order
+        label: Position in the list
+        description: 1 shows first.
+        type: number
+      - name: draft
+        label: Hide this case study (draft)
+        type: boolean
+        default: true
+      - name: summary
+        label: One-line summary
+        type: text
+      - name: role
+        label: Your role
+        type: string
+      - name: timeline
+        label: Timeline
+        type: string
+      - name: status
+        label: Status
+        type: string
+      - name: image
+        label: Cover image
+        type: image
+      - name: metrics
+        label: Key numbers (2–3)
+        type: object
+        list:
+          max: 3
+          collapsible:
+            summary: '{value} {label}'
+        fields:
+          - name: value
+            label: Number
+            type: string
+          - name: label
+            label: What it means
+            type: string
+      - name: tldr
+        label: In short (2 sentences)
+        type: text
+      - name: body
+        label: Story
+        description: 'Use headings: Why it mattered, How it works, What I learned (as quotes), Results.'
+        type: rich-text
+
+  - name: site
+    label: Home page & profile
+    type: file
+    path: content/site.json
+    fields:
+      - name: name
+        label: Full name
+        type: string
+      - name: shortName
+        label: Short name
+        type: string
+      - name: tagline
+        label: Tag next to your name
+        type: string
+      - name: role
+        label: Role (above headline)
+        type: string
+      - name: headline
+        label: Headline
+        type: string
+      - name: intro
+        label: Intro paragraph
+        type: text
+      - name: learning
+        label: Learning line
+        type: text
+      - name: photo
+        label: Your photo
+        type: image
+      - name: location
+        label: Location
+        type: string
+      - name: banner
+        label: Top banner text
+        type: string
+      - name: linkedin
+        label: LinkedIn URL
+        type: string
+      - name: contactFormEndpoint
+        label: Contact form URL (Formspree)
+        type: string
+      - name: highlights
+        label: Highlights
+        type: object
+        list:
+          max: 4
+          collapsible:
+            summary: '{value} {label}'
+        fields:
+          - name: value
+            label: Number
+            type: string
+          - name: label
+            label: Text
+            type: string
+          - name: project
+            label: Links to case study
+            description: The case study's file name without .md, e.g. ai-voice-agents
+            type: string
+      - name: certificationGroups
+        label: Certifications
+        type: object
+        list:
+          collapsible:
+            summary: '{group}'
+        fields:
+          - name: group
+            label: Group name
+            type: string
+          - name: items
+            label: Certificates
+            type: object
+            list:
+              collapsible:
+                summary: '{title}'
+            fields:
+              - name: title
+                label: Certificate
+                type: string
+              - name: issuer
+                label: Issuer
+                type: string
+              - name: date
+                label: Date
+                type: string
+              - name: url
+                label: Verify link
+                type: string
+              - name: badge
+                label: Badge letters
+                type: string
+              - name: color
+                label: Badge color
+                type: string
